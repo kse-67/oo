@@ -7,8 +7,8 @@
   <tr><td>1</td><td>Практическая работа №1</td><td><a href="УП/УП1.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Практическая работа №2</td><td><a href="УП/УП2.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №3</td><td><a href="УП/УП3.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №4</td><td><a href="УП/УП4.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №5</td><td><a href="УП/УП5.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Практическая работа №6</td><td><a href="УП/УП6.pdf">открыть</a></td></tr>
-  <tr><td>3</td><td>Итоговый отчёт</td><td><a href="УП/itogovyy-otchet-up-09-02.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Практическая работа №4</td><td><a href="УП/УП4.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Практическая работа №5</td><td><a href="УП/УП5.pdf">открыть</a></td></tr>
+  <tr><td>6</td><td>Практическая работа №6</td><td><a href="УП/УП6.pdf">открыть</a></td></tr>
+  <tr><td>7</td><td>Итоговый отчёт</td><td><a href="УП/itogovyy-otchet-up-09-02.pdf">открыть</a></td></tr>
 </table>
