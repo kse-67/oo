@@ -12,3 +12,14 @@
   <tr><td>6</td><td>Практическая работа №6</td><td><a href="УП/УП6.pdf">открыть</a></td></tr>
   <tr><td>7</td><td>Итоговый отчёт</td><td><a href="УП/itogovyy-otchet-up-09-02.pdf">открыть</a></td></tr>
 </table>
+## Лабораторные работы
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
+  <tr><td>1</td><td>Лабораторная №1</td><td><a href="lab/lab1.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лабораторная №2</td><td><a href="lab/lab2.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Лабораторная №3</td><td><a href="lab/lab3.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Лабораторная №4</td><td><a href="lab/lab4.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Лабораторная №5</td><td><a href="lab/lab5.pdf">открыть</a></td></tr>
+  <tr><td>6</td><td>Лабораторная №6</td><td><a href="lab/lab6.pdf">открыть</a></td></tr>
+  <tr><td>7</td><td>Лабораторная №7</td><td><a href="lab/lab7.pdf">открыть</a></td></tr>
+</table>
